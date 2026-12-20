@@ -1,0 +1,2 @@
+# Merastrat
+Indian Stocks
